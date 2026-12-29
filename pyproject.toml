@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canadian-resp-cesg-education-planner"
+version = "0.1.0"
+description = "Canadian RESP & 20% CESG ($7,200 cap) education savings optimizer comparing annual pacing vs front-loading + local LM Studio brief"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+
+[project.scripts]
+canadian-resp-cesg-education-planner = "canadian_resp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
